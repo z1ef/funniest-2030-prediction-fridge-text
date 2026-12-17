@@ -5,9 +5,9 @@ RULES specify for this bounty. It only writes that one file.
 """
 
 LINE = (
-    "In 2030, my fridge will text me at 3:07 a.m.: "
-    "'Third night of cheese from the bag. I have the photos. "
-    "One vegetable, and this never happened.'"
+    "In 2030, the 7:42 self-driving bus will hold its doors "
+    "for one running man, then bill all 31 passengers $0.03 each "
+    "for the delay, itemized as 'kindness.'"
 )
 
 
